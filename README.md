@@ -1,6 +1,6 @@
 # 📋 Attendance Management System
 
-A desktop application for managing student attendance, built with **Java Swing** and **CSV file storage**. Designed as a clean, modern GUI tool that lets teachers or administrators register students, mark daily attendance, and view reports — all without any external database.
+A desktop application for managing student attendance, built with **Java Swing** and **CSV file storage**. Designed as a clean, modern GUI tool that lets teachers or administrators register students, mark daily attendance, and view reports all without any external database.
 
 ---
 
@@ -14,11 +14,11 @@ A desktop application for managing student attendance, built with **Java Swing**
 
 ## ✨ Features
 
-- **Student Management** — Add students with name, roll number, and course; remove them with a single click; search by name or roll number in real-time
-- **Mark Attendance** — Load any date, check/uncheck present students, save with one click; supports re-editing past dates
-- **Attendance Reports** — Overall summary table showing present days, total days, and attendance percentage per student; per-student detail view with date-wise history
-- **Persistent CSV Storage** — All data is saved to plain-text CSV files in a `data/` folder — no database setup required
-- **Modern Dark UI** — Deep-navy + amber theme built entirely with Java Swing; no third-party UI libraries needed
+- **Student Management** : Add students with name, roll number, and course; remove them with a single click; search by name or roll number in real-time
+- **Mark Attendance** : Load any date, check/uncheck present students, save with one click; supports re-editing past dates
+- **Attendance Reports** : Overall summary table showing present days, total days, and attendance percentage per student; per-student detail view with date-wise history
+- **Persistent CSV Storage** : All data is saved to plain-text CSV files in a `data/` folder — no database setup required
+- **Modern Dark UI** : Deep-navy + amber theme built entirely with Java Swing; no third-party UI libraries needed
 
 ---
 
@@ -73,7 +73,7 @@ Download JDK from: https://adoptium.net or https://www.oracle.com/java/technolog
 
 ## 🚀 Getting Started
 
-### Option 1 — Use the run scripts (easiest)
+### Option 1 : Use the run scripts (easiest)
 
 **Windows:**
 ```bat
@@ -88,7 +88,7 @@ chmod +x run.sh
 
 ---
 
-### Option 2 — Compile and run manually
+### Option 2 : Compile and run manually
 
 **Step 1 — Compile**
 
